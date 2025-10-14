@@ -69,3 +69,4 @@ Para subir el proyecto entero, hay que hacer **gitFLS** y añadir **.gitignore**
 ![alt text](imgs/image-11.png)
 
 Revisamos el Depot, ya tenemos el proyecto subido.
+![alt text](imgs/image-14.png)
